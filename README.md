@@ -10,10 +10,9 @@ A Python project comparing a hand-built logistic regression model (NumPy only) a
 ## Results
 | Model | Accuracy | Training Time |
 |---|---|---|
-| From Scratch | ~95% | ~Xs |
+| From Scratch | ~98% | ~Xs |
 | Scikit-learn | ~97% | ~Xs |
 
-*(fill in your actual results after running)*
 
 ## Concepts Demonstrated
 - Sigmoid function and binary cross-entropy loss
